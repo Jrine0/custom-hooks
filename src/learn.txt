@@ -1,0 +1,49 @@
+this is a normal function which does not saves the state
+
+function Counter() {
+  let count = 0;
+  count++;
+
+  return <h1>{count}</h1>;
+}
+
+
+this is a useState
+const [state, setState] = useState(initialState);
+0,"hello world", [],{,,,}
+
+set state will replace value
+
+and this si useEffect
+
+Case 1: No dependency array
+useEffect(() => {
+  console.log("runs");
+});
+Runs after every render
+
+Case 2: Empty array
+useEffect(() => {
+  console.log("runs once");
+}, []);
+Runs only on mount
+
+Case 3: With dependencies
+useEffect(() => {
+  console.log("runs when count changes");
+}, [count]);
+Runs when count changes
+
+
+
+#React memory:
+#slot 0 → count = 0
+
+
+const TheBestResource = () => {
+  return (
+    https://react.dev/reference/react/hooks
+  );
+} 
+
+
